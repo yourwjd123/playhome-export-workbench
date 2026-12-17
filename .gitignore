@@ -1,0 +1,10 @@
+.venv/
+build/
+dist/
+__pycache__/
+captures/
+输出/
+settings.json
+*.log
+*.spec
+probe/*.dll
